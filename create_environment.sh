@@ -100,7 +100,7 @@ else
     exit 1
 fi
 
-if [ -f "./functions.sh" ]; 
+if [ -f "./functions.sh" ]; then 
     source ./functions.sh
 else
     echo "Error: functions.sh not found in ./scripts/" 
